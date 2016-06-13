@@ -1,12 +1,41 @@
 # Naming conventions
 
+
 ## Member variables
 
-Variable names should be descriptive, but not overly long. All member variables are written in camel-case with an initial capital letter and end in an underscore. For example,
+Variable names should be descriptive, but not overly long.
+
+### Public member variables
+
+Public member variables are written in camel-case with an initial lowercase letter.
+
+### Private member variables
+
+Private member variables are written in camel-case with an initial capital letter and end in an underscore. For example,
 
 `ParticleCombinations_`
+
 `DecayTrees_`
+
 `Mass_`
+
+## Member functions
+
+Member functions are written in camel-case with an initial lowercase letter.
+
+### Getters & Setters
+
+* Getter functions are named for the variable they get and are **not** prefixed with `get`.
+
+* Setter functions are enamed for the variable they set and **are** prefixed with `set`.
+
+If a variable has both a setter and a getter, they must have identical naming but for the prefix `set` in the setter. For example,
+
+    /// The getter
+    const DecayTreeVector& decayTrees() const;
+
+    /// The setter
+    void setDecayTrees(const DecayTreeVector& dtv);
 
 # Member vs. Nonmember
 
