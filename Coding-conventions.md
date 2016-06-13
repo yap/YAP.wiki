@@ -13,11 +13,11 @@ Public member variables are written in camel-case with an initial lowercase lett
 
 Private member variables are written in camel-case with an initial capital letter and end in an underscore. For example,
 
-`ParticleCombinations_`
+    ParticleCombinationVector ParticleCombinations_;
+    DecayTreeVector DecayTrees_;
+    RealParameter Mass_;
 
-`DecayTrees_`
-
-`Mass_`
+# Functions
 
 ## Member functions
 
@@ -36,6 +36,15 @@ If a variable has both a setter and a getter, they must have identical naming bu
 
     /// The setter
     void setDecayTrees(const DecayTreeVector& dtv);
+
+## Nonmember functions
+
+Nonmember functions are written in lowercase with underscores between words. For example,
+
+    const std::string to_string(const DecayTree& dt);
+    const std::vector<double> fit_fractions(const ModelIntegral& MI);
+
+# `Const`'ness
 
 # Member vs. Nonmember
 
