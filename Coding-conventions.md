@@ -46,6 +46,14 @@ Nonmember functions are written in lowercase with underscores between words. For
 
 # `Const`'ness
 
+## Member functions
+
+Any member function that does not change the state of the object must be marked `const`.
+
+## Function return values
+
+Fundamental-type return values and object-return values that are not to be acted upon must be marked `const`. 
+
 # Member vs. Nonmember
 
 Prefer writing nonmember functions to member functions.
