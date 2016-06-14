@@ -36,12 +36,13 @@ Member functions are written in camel-case with an initial lowercase letter.
 * Setter functions are enamed for the variable they set and **are** prefixed with `set`.
 
 If a variable has both a setter and a getter, they must have identical naming but for the prefix `set` in the setter. For example,
+```cpp
+/// The getter
+const DecayTreeVector& decayTrees() const;
 
-    /// The getter
-    const DecayTreeVector& decayTrees() const;
-
-    /// The setter
-    void setDecayTrees(const DecayTreeVector& dtv);
+/// The setter
+void setDecayTrees(const DecayTreeVector& dtv);
+```
 
 ## Nonmember functions
 
