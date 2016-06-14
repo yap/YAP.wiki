@@ -6,10 +6,10 @@
 Variable names should be descriptive, but not overly long.
 
 Single objects have singular names; containers have plural names. For example
-
-    ParticleCombination ParticleCombination_;
-    ParticleCombinationVector ParticleCombinations_;
-  
+```cpp
+ParticleCombination ParticleCombination_;
+ParticleCombinationVector ParticleCombinations_;
+```
 
 ### Public member variables
 
@@ -18,10 +18,11 @@ Public member variables are written in camel-case with an initial lowercase lett
 ### Private member variables
 
 Private member variables are written in camel-case with an initial capital letter and end in an underscore. For example,
-
-    ParticleCombinationVector ParticleCombinations_;
-    DecayTreeVector DecayTrees_;
-    RealParameter Mass_;
+```cpp
+ParticleCombinationVector ParticleCombinations_;
+DecayTreeVector DecayTrees_;
+RealParameter Mass_;
+```
 
 # Functions
 
@@ -47,9 +48,10 @@ void setDecayTrees(const DecayTreeVector& dtv);
 ## Nonmember functions
 
 Nonmember functions are written in lowercase with underscores between words. For example,
-
-    const std::string to_string(const DecayTree& dt);
-    const std::vector<double> fit_fractions(const ModelIntegral& MI);
+```cpp
+const std::string to_string(const DecayTree& dt);
+const std::vector<double> fit_fractions(const ModelIntegral& MI);
+```
 
 # `Const`'ness
 
