@@ -5,6 +5,13 @@
 
 Variable names should be descriptive, but not overly long.
 
+Single objects have singular names; containers have plural names. For example
+```cpp
+ParticleCombination ParticleCombination_;
+ParticleCombinationVector ParticleCombinations_;
+```
+    
+
 ### Public member variables
 
 Public member variables are written in camel-case with an initial lowercase letter.
