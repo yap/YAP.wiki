@@ -1,5 +1,4 @@
-We use [Doxygen](http://www.stack.nl/~dimitri/doxygen/) to document our code. 
-
+We use [Doxygen](http://www.stack.nl/~dimitri/doxygen/) to document our code. An _usually-not-up-to-date_ version of the documentation can be found at [this](http://yap.github.io/YAP/index.html) page.
 ## Conventions used
 
 The code has to be documented in the header files.
