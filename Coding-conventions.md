@@ -26,6 +26,14 @@ RealParameter Mass_;
 
 # Functions
 
+## arguments
+
+Function argument parameters should not be written in camel case. They may be capitalized or lowercased, but underscores should be used instead of camel-casing (so as to clearly denote arguments from member functions or variables). For examples
+```cpp
+DecayingParticle::DecayingParticle(const std::string& name, const QuantumNumbers& q, double radial_size, std::shared_ptr<MassShape> mass_shape)
+```
+with `radial_size` and `mass_shape` instead of `radialSize` and `massShape`.
+
 ## Member functions
 
 Member functions are written in camel-case with an initial lowercase letter.
